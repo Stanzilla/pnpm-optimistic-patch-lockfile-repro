@@ -1,0 +1,9 @@
+diff --git a/index.js b/index.js
+index 27f19b757f7c1186b92c405a213bf0dd9b6cbe95..8d44868d3a942384c0345f540cfbdd091da48bd6 100644
+--- a/index.js
++++ b/index.js
+@@ -1,3 +1,4 @@
++// patched v1
+ /*!
+  * is-number <https://github.com/jonschlinkert/is-number>
+  *
