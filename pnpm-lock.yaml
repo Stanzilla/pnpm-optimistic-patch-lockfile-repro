@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 patchedDependencies:
-  is-number@7.0.0: d5f38470587810c2e8955e89daa8ca0ad229b2ab9e4f4496c0cecfcfd22da6c2
+  is-number@7.0.0: e9fce2ff0d0ca09fa0eb74d042091debe30c0fbd796ecc4df968980e4712b686
 
 importers:
 
@@ -13,7 +13,7 @@ importers:
     dependencies:
       is-number:
         specifier: 7.0.0
-        version: 7.0.0(patch_hash=d5f38470587810c2e8955e89daa8ca0ad229b2ab9e4f4496c0cecfcfd22da6c2)
+        version: 7.0.0(patch_hash=e9fce2ff0d0ca09fa0eb74d042091debe30c0fbd796ecc4df968980e4712b686)
 
 packages:
 
@@ -23,4 +23,4 @@ packages:
 
 snapshots:
 
-  is-number@7.0.0(patch_hash=d5f38470587810c2e8955e89daa8ca0ad229b2ab9e4f4496c0cecfcfd22da6c2): {}
+  is-number@7.0.0(patch_hash=e9fce2ff0d0ca09fa0eb74d042091debe30c0fbd796ecc4df968980e4712b686): {}
