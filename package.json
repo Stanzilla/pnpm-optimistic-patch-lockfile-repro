@@ -4,6 +4,7 @@
   "private": true,
   "packageManager": "pnpm@11.1.1",
   "dependencies": {
-    "is-number": "7.0.0"
+    "is-number": "7.0.0",
+    "is-odd": "3.0.1"
   }
 }
